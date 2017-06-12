@@ -1,5 +1,5 @@
 
-                                                              core java theory
+                                                    **path setup**
 
      1) open my computer
      2)c drive
